@@ -3,3 +3,7 @@ while True:
     print("1. Start Timer")
     print("2. Set Timer")
     print("3. Exit")
+    choice = input("Enter your choice (1/2/3): ")
+    while choice not in ['1', '2', '3']:
+        print("Invalid choice. Please try again.")
+        choice = input("Enter your choice again (1/2/3): ")
