@@ -14,7 +14,7 @@ while True:
         print("Set Timer selected.")
         minutes = int(input("Enter minutes: "))
         seconds = int(input("Enter seconds: "))
-        print(f"Timer set: {minutes}:{seconds}")
+        print(f"Timer set: {minutes}:{seconds:02d}")
     elif choice == "3":
         print("Stopping Countdown Timer...")
     elif choice == "4":
