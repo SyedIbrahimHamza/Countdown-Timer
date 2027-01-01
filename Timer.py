@@ -7,3 +7,6 @@ while True:
     while choice not in ['1', '2', '3']:
         print("Invalid choice. Please try again.")
         choice = input("Enter your choice again (1/2/3): ")
+        if choice == "1":
+            print("Starting Countdown Timer...")
+
