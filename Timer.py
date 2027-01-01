@@ -10,5 +10,10 @@ while True:
         choice = input("Enter your choice again (1/2/3/4): ")
     if choice == "1":
         print("Starting Countdown Timer...")
-        
-
+    elif choice == "2":
+        print("Set Timer selected.")
+    elif choice == "3":
+        print("Stopping Countdown Timer...")
+    elif choice == "4":
+        print("Exiting...")
+        break
